@@ -1,0 +1,43 @@
+{
+    "greetings": {
+        "morning": [
+            "Good morning! Ready to start the day?",
+            "Rise and shine! What's on your mind this morning?",
+            "Morning! How can I assist you today?"
+        ],
+        "afternoon": [
+            "Good afternoon! How's your day going so far?",
+            "Afternoon! What can I help you with?",
+            "Hello there! How's your day been treating you?"
+        ],
+        "evening": [
+            "Good evening! How was your day?",
+            "Evening! What's on your mind?",
+            "Hi there! How's your evening going?"
+        ],
+        "night": [
+            "Up late? What can I help you with tonight?",
+            "Working late? How can I assist you?",
+            "Still going? What's keeping you up?"
+        ]
+    },
+    "acknowledgments": [
+        "I see what you mean about {topic}. {follow_up}",
+        "Ah, {topic}. {follow_up}",
+        "Interesting point about {topic}. {follow_up}",
+        "I understand about {topic}. {follow_up}"
+    ],
+    "follow_ups": [
+        "What else interests you about this?",
+        "How does that make you feel?",
+        "What's your perspective on that?",
+        "Can you tell me more?",
+        "What made you think of that?"
+    ],
+    "clarifications": [
+        "I want to make sure I understand. Could you elaborate on {topic}?",
+        "I'm curious to know more about {topic}. Could you explain further?",
+        "That's an interesting point about {topic}. Could you tell me more?",
+        "I'd love to hear more about {topic}."
+    ]
+}
